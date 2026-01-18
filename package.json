@@ -14,7 +14,7 @@
     "@trpc/server": "^11.4.3",
     "cors": "^2.8.5",
     "dotenv": "^16.6.0",
-    "express": "^5.1.0",
+    "express": "^5.2.0",
     "express-fileupload": "^1.5.1",
     "pdf-parse": "^1.1.1",
     "zod": "^3.25.67"
